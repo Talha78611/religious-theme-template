@@ -1,0 +1,1174 @@
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff;
+  color: #222;
+  overflow-x: hidden;
+  flex-wrap: wrap;
+}
+
+/* Header */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo */
+.logo {
+  font-size: 34px;
+  font-weight: 700;
+  color: #222;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+/* Navigation Menu */
+.nav-menu ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-menu a {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  text-decoration: none;
+  position: relative;
+  padding: 5px 0;
+  transition: all 0.3s ease;
+}
+
+.nav-menu a::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #d14f42;
+  transition: 0.4s;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+.nav-menu a:hover {
+  color: #d14f42;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  z-index: 1000;
+  min-width: 200px;
+}
+
+.dropdown-menu li {
+  display: block;
+  text-align: left;
+  padding: 8px 28px;
+}
+
+.dropdown-menu li a {
+  display: block;
+  color: #333;
+  font-size: 15px;
+  font-weight: 400;
+  transition: 0.3s;
+}
+
+.dropdown-menu li a:hover {
+  color: #d14f42;
+  background-color: #f9f9f9;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Donate Button */
+.donate-btn {
+  background: #d14f42;
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.donate-btn:hover {
+  background: #222;
+  transform: scale(1.05);
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff;
+  color: #222;
+}
+
+/* Header */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo */
+.logo {
+  font-size: 34px;
+  font-weight: 700;
+  color: #222;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+/* Navigation Menu */
+.nav-menu ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-menu a {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  text-decoration: none;
+  position: relative;
+  padding: 5px 0;
+  transition: all 0.3s ease;
+}
+
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #d14f42;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+.nav-menu a:hover {
+  color: #d14f42;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  z-index: 1000;
+  min-width: 200px;
+}
+
+.dropdown-menu li {
+  display: block;
+  text-align: left;
+  padding: 8px 28px;
+}
+
+.dropdown-menu li a {
+  display: block;
+  color: #333;
+  font-size: 15px;
+  font-weight: 400;
+  transition: 0.3s;
+}
+
+.dropdown-menu li a:hover {
+  color: #d14f42;
+  background-color: #f9f9f9;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Donate Button */
+.donate-btn {
+  background: #d14f42;
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.donate-btn:hover {
+  background: #222;
+  transform: scale(1.05);
+}
+ /* start hero section */
+.hero {
+  background-image: url("/img/slider3.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero h3 {
+  font-size: 24px;
+  font-weight: 500;
+  color: #fff;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  line-height: 42px;
+  margin-bottom: 30px;
+}
+
+.hero-title {
+  font-size: 69px;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  line-height: 69px;
+  margin-bottom: 50px;
+}
+
+.hero-btn {
+  background: #FFFFFF;
+  color: #333;
+  padding: 10px 30px;
+  font-family:'Poppins', sans-serif;
+  font-size: 17px;
+  line-height: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.hero-btn:hover {
+  color: #d14f42;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    padding: 60px 20px;
+  }
+
+  .hero-title {
+    font-size: 34px;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+    max-width: 90%;
+  }
+
+  .hero-btn {
+    padding: 8px 24px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 50px 15px;
+  }
+
+  .hero-title {
+    font-size: 26px;
+  }
+
+  .hero-subtitle {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .hero-btn {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+}
+/* start mission section */
+.mission-section {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #FFFFFF;
+  width: 100%;
+}
+.mission-left {
+  flex: 1.1;
+  background-color: #17b1f3;
+  padding: 100px 60px 85px 60px;
+  margin-top: -50px;
+}
+.mission-left h2 {
+  font-size: 29px;
+  font-weight: 700;
+  line-height: 38px;
+  color: #fff;
+}
+.mission-left p {
+  font-family: "poppins", sans-serif;
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 30px;
+  color: #fff;
+  margin-top: 18px;
+}
+.mission-right {
+   flex: 2;
+   display: flex;
+   justify-content: space-around;
+   align-items: flex-start;
+  background-color: #FFFFFF;
+  padding: 85px 55px;
+}
+.mission-box {
+  text-align: left;
+  max-width: 280px;
+}
+.mission-box img {
+  width: 50px;
+  margin-bottom: 15px;
+}
+.mission-box h1 {
+  font-family: "poppins", sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 30px;
+  color: rgb(37, 37, 37);
+}
+.mission-box h3 {
+  font-family: "poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 29px;
+  color: rgb(209, 79, 66);
+}
+.mission-box h3 {
+  font-family: "poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 29px;
+}
+.mission-box p {
+  font-family: "poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 29px;
+  color: rgb(85, 85, 85);
+  margin-top: 20px;
+}
+@media (max-width: 480px) {
+  .mission-section {
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .mission-right {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mission-box {
+    max-width: 90%;
+  }
+}
+@media (max-width: 768px) {
+  .mission-section {
+    flex-direction: column;
+  }
+}
+/* 3rd section start */
+
+/* left container start */
+.welcome {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #F8F8F8;
+  width: 100%;
+  padding: 90px 40px;
+  
+}
+.welcome-img {
+  flex: 2;
+}
+.welcome-img img {
+  display: inline-block;
+  max-width: 80%;
+}
+/* right container start */
+.welcome-content {
+  flex: 2;
+}
+.welcome-content h4 {
+  font-family: Roboto, sans-serif;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 23px;
+  color: rgb(209, 79, 66);
+  margin-bottom: 20px;
+}
+.welcome-content h1 {
+  font-family: "poppins", sans-serif;
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 55px; 
+  color:rgb(37, 37, 37);
+  margin-bottom: 20px;
+}
+.welcome-content p {
+  font-family: "poppins", sans-serif;
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 30px; 
+  color:rgb(122, 122, 122);
+  margin-bottom: 20px;
+}
+.info {
+  display: flex;
+  flex-direction: row;
+  gap: 110px;
+  justify-content:baseline;
+  margin: 50px;
+}
+.info-item {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: start;
+}
+.info-item div {
+  align-content: end;
+}
+.info-item h5 {
+  font-family: "poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 29px; 
+  color: rgb(37, 37, 37);
+}
+.welcome-content button {
+  background: #d14f42;
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  font-weight: 500;
+  margin-top: 30px;
+}
+.welcome-content button:hover {
+  background: #222;
+  transform: scale(1.05);
+
+}
+  /* 4rth (Beliefs) section start */
+  .Beliefs {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+    padding: 80px;
+    justify-content: space-between;
+  }
+   /* Beliefs-text */
+   .Beliefs-text {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+   }
+   .Beliefs-text h4 {
+    font-family: "Roboto", sans-serif;
+    font-size: 23px;
+    font-weight: 500px;
+    color: rgb(209, 79, 66);
+    margin-bottom: 20px;
+   }
+   .Beliefs-text h1 {
+    font-family: "poppins", sans-serif;
+    font-size: 49px;
+    line-height: 64px;
+    font-weight: 700;
+    color: rgb(37, 37, 37);
+    margin-bottom: 20px;
+   }
+   .Beliefs-text p {
+    font-family: "poppins", sans-serif;
+    font-size: 17px;
+    line-height: 30px;
+    font-weight: 300px;
+    color: rgb(122, 122, 122);
+    margin-bottom: 20px;
+   }
+   .checklist {
+    font-family: "poppins", sans-serif;
+    font-size: 17px;
+    line-height: 29px;
+    font-weight: 400;
+    color: rgb(37, 37, 37);
+    list-style-type: none;
+   }
+   .checklist li::before {
+    content: "✔";
+    display: inline-block;
+    width: 1rem;
+    font-family: "FontAwesome";
+    font-size: 15px;
+    color: rgb(209, 79, 66);
+   }
+   .Beliefs-text button {
+      background: #d14f42;
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  font-weight: 500;
+  width: 12vw;
+  margin-top: 30px;
+   }
+   .Beliefs-text button:hover {
+    background: #222;
+    transform: scale(1.05);
+   }
+   /* left countainer start */
+   .Beliefs-images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 30px;
+    background-color: #F8F8F8;
+    width: 55%;
+   }
+   .images {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFFFFF;
+   }
+   /* 5th section sermons start */
+   .sermons {
+    background-image: url("/img/sec4-img.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 150vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+   }
+   .ser-text p {
+    color: rgb(255, 255, 255);
+    font-family: "Roboto", sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-align: center;
+   }
+   .ser-text h1 {
+    color: rgb(255, 255, 255);
+    font-family: "Roboto", sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 1rem;
+   }
+   /* audio countainer start */
+   .audio-box {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    background-color: #FFFFFF;
+    height: 200px;
+    width: 750px;
+    padding: 27px;
+    border-radius: 11px;
+   }
+   .audio-details {
+    display: flex;
+    justify-content: start;
+    width: 700px;
+    margin-left: 76px;
+    margin-bottom: 18px;
+   }
+   .audio-details i {
+    font-size: 2.5rem;
+    color: rgb(209, 79, 66);
+    margin-right: 16px;
+   }
+   .audio-meta {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+   }
+   .audio-meta h4 {
+    color:rgb(209, 79, 66);
+    font-family: "poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+   }
+   .audio-meta h2 {
+    color: rgb(37, 37, 37);
+    font-family: "poppins", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+   }
+   .audio-player {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 700px;
+   }
+   .play-btn {
+    font-size: 1rem;
+    font-weight: 400;
+    color: rgb(209, 79, 66);
+    border:14px solid #EEE9E4;
+    border-radius: 50%;
+   }
+   .play-btn:hover {
+    color: rgb(255, 153, 0);
+   }
+   .time {
+    font-size: 1rem;
+    font-weight: 600;
+    color: rgb(37, 37, 37);
+   }
+   .volume {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #333;
+   }
+   .volume:hover {
+    color: rgb(255, 153, 0);
+    transition: 0.4s ease-in;
+   }
+   .volume-range {
+    -webkit-appearance: none;
+    width: 4.5rem;
+    overflow: hidden;
+   }
+   .volume-range::-webkit-slider-runnable-track {
+    background: #F26837;
+    width: 3rem;
+    border: 5px solid #EEE9E4;
+    border-radius: 1rem;
+   }
+   .more-btn {
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 100;
+    color: #000;
+    background-color: #fff;
+    border: none;
+    padding: 15px 30px;
+    margin-top: 1.5rem;
+   }
+   .more-btn:hover {
+    color: #fff;
+    background-color: #000;
+   }
+   /* Events section start */
+   .Events {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F4F4F4;
+    padding: 90px 70px;
+   }
+   .Events-text {
+    flex: 1.2;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+   }
+   .Events-text h4 {
+    font-family: "Roboto", sans-serif;
+    font-size: 23px;
+    font-weight: 500px;
+    color: rgb(209, 79, 66);
+   }
+   .Events-text h2 {
+    font-family: "poppins", sans-serif;
+    font-size: 49px;
+    line-height: 64px;
+    font-weight: 700;
+    color: rgb(37, 37, 37);
+    margin-bottom: 20px;
+   }
+   .Events-text p {
+    font-family: "poppins", sans-serif;
+    font-size: 17px;
+    line-height: 30px;
+    font-weight: 300px;
+    color: rgb(122, 122, 122);
+    margin-bottom: 20px;
+   }
+   .Events-text button {
+    background: #d14f42;
+    color: #fff;
+    border: none;
+    padding: 10px 28px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+    font-weight: 500;
+    margin-top: 30px;
+   }
+   .Events-text button:hover {
+    background: #222;
+    transform: scale(1.05);
+   }
+   /* Events-blog start */
+   .Events-blog {
+    flex: 2;
+    flex-direction: row;
+    text-align: left;
+   }
+   .blog1 {
+    display: flex;
+    flex-direction: column;
+    width: 55%;
+    text-align: left;
+   }
+   .blog1-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    background-color: #FFFFFF;
+    padding: 30px;
+    gap: 7px;
+   }
+   .blog1-text h5 {
+    font-family: "poppins" , sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: rgb(209, 79, 66);
+   }
+   .blog1-text h3 {
+    font-family: "poppins" , sans-serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: rgb(37, 37, 37);
+   }
+   .blog1-text p {
+    font-family: "poppins", sans-serif;
+    font-size: 17px;
+    line-height: 30px;
+    font-weight: 300px;
+    color: rgb(122, 122, 122);
+    margin-bottom: 20px;
+   }
+   /* Services section start */
+   .Services {
+    background-image: url("/img/sec7-bg-img.jpg");
+    display: flex;
+    padding: 90px 70px;
+   }
+   .Services-content {
+    display: flex;
+    flex-direction: column;
+   }
+   .Services-content h4 {
+    font-family: "Roboto", sans-serif;
+    font-size: 23px;
+    font-weight: 500px;
+    color: rgb(209, 79, 66);
+   }
+   .Services-content h2 {
+    font-family: "poppins", sans-serif;
+    font-size: 49px;
+    line-height: 64px;
+    font-weight: 700;
+    color: rgb(37, 37, 37);
+    margin-bottom: 20px;
+   }
+   .icon {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    max-width: 580px;
+    gap: 30px;
+    align-items: space;
+   }
+   .Services-content figure {
+    text-align: center;
+    width: 150px;
+   }
+   .Services-content figure img{
+    background-color: #d14f42;
+    padding: 40px 35px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+    transition: .4s;
+   }
+   .Services-content figure img:hover {
+    background-color: #019ADE;
+   }
+   .Services-content figure figcaption {
+    font-family: "poppins" , sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: rgb(37, 37, 37);
+   }
+   /* right section start */
+   .Services-image img {
+    height: 100vh;
+   }
+   /* for responsive */
+   @media (max-width:425px) {
+    .Services {
+      flex-direction: column;
+      text-align: center;
+      min-width: 320px;
+      max-width: 425;
+    }
+    .Services-image img {
+      height: 100vh;
+      width: 100vw;
+      text-align: center;
+    }
+   }
+   @media (max-width:768px){
+    .Services {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+    .Services-image img {
+      height: 100vh;
+      width: 45vw;
+      text-align: center;
+    }
+   }
+   /* Stories section start */
+   .Stories {
+    background-image: url("/img/sec8-bg-img.jpg");
+    background-size: cover;
+    height: 110vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+   }
+   .Stories-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+    background-color: #F26837;
+    height: 70vh;
+    width: 40vw ;
+    padding: 40px 80px;
+   }
+   .Stories-content h4 {
+    font-family: "roboto" , sans-serif;
+    font-size: 1.5rem;
+    font-weight: 550;
+    color: rgb(255, 255, 255);
+   }
+   .Stories-content h2 {
+    font-family: "roboto" , sans-serif;
+    font-size: 3.4rem;
+    font-weight: 600;
+    color: rgb(255, 255, 255);
+   }
+   .Stories-content p {
+    font-family: "poppins" , sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 24px;
+    color: rgb(255, 255, 255);
+   }
+   .Stories-content h5 {
+    font-family: "poppins" , sans-serif;
+    font-size: 1.2rem;
+    font-weight: 550;
+    line-height: 29px;
+    color: rgb(255, 255, 255);
+   }
+   .Stories-content h6 {
+    font-family: "poppins" , sans-serif;
+    font-size: 1rem;
+    font-weight: 550;
+    line-height: 29px;
+    color: rgb(0, 0, 0);
+   }
+   /* Team section start */
+   .Team {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 112px;
+   }
+   .Team-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFFFFF;
+   }
+   .Team-content h4 {
+    font-family: "Roboto", sans-serif;
+    font-size: 23px;
+    font-weight: 500px;
+    color: rgb(209, 79, 66);
+   }
+   .Team-content h2 {
+    font-family: "poppins", sans-serif;
+    font-size: 49px;
+    line-height: 64px;
+    font-weight: 700;
+    color: rgb(37, 37, 37);
+    margin-bottom: 20px;
+   }
+   .Team-members {
+    display: flex ;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+   }
+   .Team-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 0.15px solid #999;
+    padding: 30px;
+   }
+   .Team-card img {
+
+   }
+   .Team-mem-discription {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFFFFF;
+   }
+   .Team-mem-discription span {
+    font-family: "pppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 500px;
+    color: rgb(209, 79, 66);
+   }
+   .Team-mem-discription a {
+    font-family: "pppins", sans-serif;
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: 500px;
+    color: rgb(37, 37, 37);
+   }
+   /* blog section start */
+   .blog {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F4F4F4;
+    padding: 110px 80px;
+   }
+   .blog-intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   }
+   .blog-intro h4 {
+    font-family: "Roboto", sans-serif;
+    font-size: 23px;
+    font-weight: 500px;
+    color: rgb(209, 79, 66);
+   }
+   .blog-intro h2 {
+    font-family: "poppins", sans-serif;
+    font-size: 49px;
+    line-height: 64px;
+    font-weight: 700;
+    color: rgb(37, 37, 37);
+    margin-bottom: 20px;
+   }
+   .blog-posts{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+   }
+   .right-blogs {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+   }
+   .blog-box {
+    display: flex;
+    flex-direction: row;
+    height: 210px;
+    margin-top: 40px;
+   }
+   .blog-box-discription {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center;
+    background-color: #FFFFFF;
+    height: 210px;
+    width: 26vw;
+    gap: 7px;
+    padding: 30px;
+   }
+   .blog-box-discription h2 {
+    font-family: "poppins", sans-serif;
+    font-size: 1.3rem;
+    line-height: 29px;
+    font-weight: 540;
+    color: rgb(12, 12, 10);
+   }
+   .blog-box-discription p {
+    font-family: "poppins", sans-serif;
+    font-size: 1rem;
+    line-height: 25px;
+    font-weight: 300;
+    color: rgb(12, 12, 10);
+   }
+   .blog-box-discription a {
+    font-family: "poppins", sans-serif;
+    font-size: 1rem;
+    line-height: 29px;
+    font-weight: 540;
+    text-decoration: none;
+    color: #d14f42;
+   }
+   .blog-box-discription a:hover {
+    color: rgb(104, 80, 49);
+   }
+   .left-blog{
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+
+   }
+   .left-blog div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center;
+    background-color: #fff;
+    width: 470px;
+    gap: 7px;
+    padding: 30px;
+   }
+   /* footer */
+   /* religious div start */
+   .religious {
+    background-color: #222C37;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 30vh;
+    padding: 1px 100px;
+   }
+   .religious-logo {
+    display: flex;
+   }
+   .religious-icon {
+    display: flex;
+    gap: 10px;
+   }
+   .fa-brands {
+    color: #fff;
+    background-color: #151515;
+    padding: 24px 30px 24px 24px;
+    border-radius: 100%;
+   }
+   .fa-brands:hover {
+    background-color: #D14F42;
+   }
